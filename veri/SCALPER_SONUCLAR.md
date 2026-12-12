@@ -1,103 +1,103 @@
-# BIST 100 gün içi (scalper) en iyi strateji listesi (2026-12-05)
+# BIST 100 gün içi (scalper) en iyi strateji listesi (2026-12-12)
 
 Gece taşıma yok (pozisyon gün sonunda kapanır). Komisyon+kayma %0,15. Seçim yalnızca dönemin ilk %70'ine bakılarak yapıldı (günde en az 0,5 işlem şartıyla); en iyi 10 aday için 11 stop / hedef / iz stop ayarı denendi. **Kontrol** sütunu seçimde hiç kullanılmayan son %30'daki gerçek sonuçtur. Karar: kontrolde kârlı mı, kâr faktörü ≥ 1,3 mü, kazanma ≥ %50 mi (3 şart).
 
 | Hisse | En iyi strateji / kombin | Zaman | Çıkış | İşlem | Günlük işlem | Kazanma | Kâr faktörü | En büyük düşüş | Toplam | Kontrol | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| KONTR | 25 VWAP Kesişimi | 1 Saat | stop 1.5 ATR + iz stop 3 ATR | 464 | 0.66 | %30 | 0.93 | -52.3% | -22.4% | +44.8% | ZAYIF |
-| VESTL | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 30 | 0.56 | %53 | 2.47 | -6.2% | +23.1% | +12.3% | GÜÇLÜ |
-| EUPWR | 03 Dip Bulucu-2 (VixFix) + 06 AlphaTrend+SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 46 | 0.78 | %52 | 2.75 | -4.5% | +35.5% | +8.8% | GÜÇLÜ |
-| TOASO | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 3R | 35 | 0.65 | %40 | 1.82 | -6.0% | +12.7% | +6.1% | ORTA |
-| ASELS | 08 MACD Dip + 10 T3 Tillson | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 36 | 0.67 | %33 | 2.28 | -2.1% | +15.1% | +3.7% | ORTA |
-| HEKTS | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 28 | 0.52 | %36 | 1.49 | -4.9% | +6.9% | +3.5% | ORTA |
-| ARCLK | 06 AlphaTrend+SuperTrend + 17 Darvas Kutusu | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 36 | 0.61 | %53 | 1.64 | -3.1% | +6.9% | +3.2% | GÜÇLÜ |
-| CWENE | 13 EMA 5x13 + 14 EMA 5x22 | 15 Dakika | Sinyal çıkışı | 40 | 0.74 | %35 | 2.55 | -5.7% | +30.6% | +2.0% | ORTA |
-| KCAER | 08 MACD Dip + 15 WMA 9x15 | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 37 | 0.69 | %51 | 1.54 | -6.5% | +8.7% | +1.3% | GÜÇLÜ |
-| ZOREN | 03 Dip Bulucu-2 (VixFix) + 04 AlphaTrend | 5 Dakika | stop 1.5 ATR + hedef 2R | 32 | 0.54 | %41 | 1.32 | -5.0% | +5.1% | +1.1% | ORTA |
-| FROTO | 14 EMA 5x22 + 15 WMA 9x15 | 15 Dakika | stop 2.5 ATR + hedef 3R | 37 | 0.69 | %30 | 1.29 | -4.8% | +3.5% | +0.4% | ZAYIF |
-| AGROT | 07 Parabolic SAR + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 35 | 0.65 | %40 | 1.24 | -4.4% | +3.2% | +0.2% | ZAYIF |
-| ENJSA | 16 SMMA 21x55 | 5 Dakika | stop 2.5 ATR + hedef 2R | 28 | 0.47 | %61 | 2.17 | -2.1% | +8.4% | +0.1% | GÜÇLÜ |
-| TABGD | 10 T3 Tillson + 26 İlk Mum Kırılımı | 15 Dakika | Sinyal çıkışı | 34 | 0.63 | %47 | 2.12 | -2.8% | +9.8% | +0.1% | ORTA |
-| ALFAS | 09 ALMA + 20 TSI Dip | 5 Dakika | stop 2.5 ATR + hedef 3R | 25 | 0.42 | %32 | 3.22 | -2.7% | +17.5% | -0.0% | ZAYIF |
-| CCOLA | 02 Dip Bulucu (Banker) + 03 Dip Bulucu-2 (VixFix) | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 25 | 0.46 | %44 | 2.2 | -1.8% | +8.7% | -0.2% | ZAYIF |
-| LMKDC | 26 İlk Mum Kırılımı + 28 Stokastik RSI | 5 Dakika | stop 1.5 ATR + iz stop 3 ATR | 44 | 0.75 | %43 | 1.69 | -3.7% | +9.5% | -0.3% | ZAYIF |
-| ULKER | 03 Dip Bulucu-2 (VixFix) + 15 WMA 9x15 | 15 Dakika | stop 1.5 ATR + hedef 3R | 28 | 0.52 | %43 | 1.57 | -3.4% | +3.8% | -0.3% | ZAYIF |
-| AKFGY | 30 Hızlı SuperTrend | 15 Dakika | Sinyal çıkışı | 25 | 0.46 | %40 | 1.11 | -4.2% | +1.4% | -0.7% | ZAYIF |
-| DOAS | 12 Bollinger20 x EMA50 + 25 VWAP Kesişimi | 5 Dakika | stop 2.5 ATR + hedef 3R | 48 | 0.81 | %38 | 1.08 | -4.1% | +0.8% | -0.7% | ZAYIF |
-| GOLTS | 04 AlphaTrend + 17 Darvas Kutusu | 5 Dakika | Sinyal çıkışı | 42 | 0.71 | %52 | 1.63 | -4.5% | +8.2% | -0.8% | ORTA |
-| CANTE | 18 Fisher Dip + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 27 | 0.5 | %37 | 1.45 | -3.2% | +4.0% | -1.0% | ZAYIF |
-| YEOTK | 10 T3 Tillson | 15 Dakika | stop 2.5 ATR + hedef 2R | 66 | 1.22 | %52 | 2.04 | -8.7% | +38.0% | -1.0% | ORTA |
-| TUKAS | 15 WMA 9x15 + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 33 | 0.61 | %39 | 1.94 | -6.4% | +17.8% | -1.4% | ZAYIF |
-| MPARK | 17 Darvas Kutusu | 5 Dakika | stop 2.5 ATR + hedef 3R | 68 | 1.15 | %44 | 1.35 | -6.0% | +9.0% | -1.6% | ZAYIF |
-| TCELL | 03 Dip Bulucu-2 (VixFix) + 08 MACD Dip | 15 Dakika | stop 2.5 ATR + hedef 2R | 26 | 0.48 | %42 | 1.32 | -4.4% | +3.3% | -1.6% | ZAYIF |
-| ENKAI | 22 Erik Kombo + 30 Hızlı SuperTrend | 5 Dakika | stop 1.5 ATR + hedef 3R | 43 | 0.73 | %33 | 1.09 | -2.4% | +0.9% | -1.7% | ZAYIF |
-| THYAO | 17 Darvas Kutusu + 25 VWAP Kesişimi | 15 Dakika | stop 1.5 ATR + hedef 3R | 30 | 0.56 | %27 | 1.65 | -4.0% | +6.3% | -1.7% | ZAYIF |
-| AKSA | 09 ALMA + 17 Darvas Kutusu | 15 Dakika | Sinyal çıkışı | 38 | 0.7 | %32 | 1.37 | -4.4% | +4.4% | -1.8% | ZAYIF |
-| YKBNK | 02 Dip Bulucu (Banker) + 07 Parabolic SAR | 5 Dakika | stop 1.5 ATR + hedef 3R | 73 | 1.24 | %45 | 1.36 | -6.5% | +6.8% | -2.2% | ZAYIF |
-| EREGL | 17 Darvas Kutusu | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 30 | 0.56 | %37 | 1.23 | -5.0% | +2.9% | -2.3% | ZAYIF |
-| TUPRS | 14 EMA 5x22 + 25 VWAP Kesişimi | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 36 | 0.67 | %39 | 1.54 | -3.8% | +7.2% | -2.4% | ZAYIF |
-| AGHOL | 27 RSI(2) Dip + 28 Stokastik RSI | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 57 | 1.06 | %54 | 1.07 | -3.3% | +0.8% | -2.5% | ZAYIF |
-| GRSEL | 25 VWAP Kesişimi + 29 EMA 9x21 + VWAP | 15 Dakika | stop 2.5 ATR + hedef 3R | 35 | 0.65 | %31 | 1.7 | -5.3% | +8.9% | -2.7% | ZAYIF |
-| SMRTG | 25 VWAP Kesişimi + 26 İlk Mum Kırılımı | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 53 | 0.98 | %23 | 1.23 | -12.4% | +5.6% | -2.7% | ZAYIF |
-| TTRAK | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R | 45 | 0.83 | %44 | 1.03 | -4.7% | +0.3% | -3.1% | ZAYIF |
-| GESAN | 23 EMA Kombo | 5 Dakika | Sinyal çıkışı | 79 | 1.34 | %34 | 1.26 | -15.1% | +10.5% | -3.2% | ZAYIF |
-| OYAKC | 02 Dip Bulucu (Banker) + 30 Hızlı SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 3R | 58 | 0.98 | %40 | 1.19 | -5.4% | +3.4% | -3.2% | ZAYIF |
-| TTKOM | 01 RSI Karpuzlu + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + hedef 2R | 34 | 0.63 | %41 | 1.3 | -4.9% | +3.2% | -3.2% | ZAYIF |
-| ALTNY | 26 İlk Mum Kırılımı + 28 Stokastik RSI | 5 Dakika | Sinyal çıkışı | 46 | 0.78 | %39 | 1.45 | -5.5% | +4.8% | -3.3% | ZAYIF |
-| BINHO | 06 AlphaTrend+SuperTrend + 11 Bollinger Orta Bant | 15 Dakika | stop 1.5 ATR + hedef 2R | 28 | 0.52 | %36 | 1.12 | -8.9% | +1.7% | -3.6% | ZAYIF |
-| MGROS | 25 VWAP Kesişimi + 26 İlk Mum Kırılımı | 15 Dakika | stop 1.5 ATR + hedef 3R | 47 | 0.87 | %30 | 1.05 | -6.4% | +0.6% | -3.6% | ZAYIF |
-| AKCNS | 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 40 | 0.74 | %45 | 1.8 | -4.4% | +16.4% | -3.7% | ZAYIF |
-| TSKB | 09 ALMA + 25 VWAP Kesişimi | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 74 | 1.37 | %28 | 1.17 | -5.5% | +3.4% | -3.8% | ZAYIF |
-| SISE | 21 MACD Kesişimi + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R | 49 | 0.91 | %22 | 1.08 | -7.7% | +1.2% | -3.9% | ZAYIF |
-| BRSAN | 15 WMA 9x15 | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 59 | 1.09 | %36 | 1.39 | -6.7% | +10.2% | -4.0% | ZAYIF |
-| MAVI | 18 Fisher Dip | 15 Dakika | stop 1.5 ATR + hedef 3R | 46 | 0.85 | %33 | 1.16 | -6.9% | +2.8% | -4.0% | ZAYIF |
-| EGEEN | 03 Dip Bulucu-2 (VixFix) + 09 ALMA | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 56 | 1.04 | %34 | 1.17 | -13.6% | +4.0% | -4.1% | ZAYIF |
-| ANSGR | 05 SuperTrend + 12 Bollinger20 x EMA50 | 5 Dakika | Sinyal çıkışı | 41 | 0.69 | %37 | 1.27 | -6.8% | +3.2% | -4.2% | ZAYIF |
-| ISCTR | 12 Bollinger20 x EMA50 + 29 EMA 9x21 + VWAP | 5 Dakika | stop 2.5 ATR + hedef 3R | 31 | 0.53 | %39 | 1.47 | -5.1% | +3.5% | -4.2% | ZAYIF |
-| ODAS | 03 Dip Bulucu-2 (VixFix) + 18 Fisher Dip | 15 Dakika | stop 2.5 ATR + hedef 3R | 30 | 0.56 | %53 | 1.61 | -5.2% | +10.3% | -4.2% | ORTA |
-| SOKM | 03 Dip Bulucu-2 (VixFix) + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 61 | 1.13 | %57 | 0.86 | -6.7% | -2.4% | -4.3% | ZAYIF |
-| GUBRF | 05 SuperTrend + 06 AlphaTrend+SuperTrend | 5 Dakika | stop 1.5 ATR + hedef 2R | 65 | 1.1 | %40 | 1.12 | -10.4% | +3.1% | -4.5% | ZAYIF |
-| ENERY | 03 Dip Bulucu-2 (VixFix) + 28 Stokastik RSI | 5 Dakika | stop 2.5 ATR + hedef 3R | 119 | 2.02 | %44 | 1.56 | -8.2% | +18.5% | -4.6% | ZAYIF |
-| GLRMK | 13 EMA 5x13 + 15 WMA 9x15 | 15 Dakika | Sinyal çıkışı | 32 | 0.59 | %47 | 1.52 | -7.8% | +9.8% | -4.6% | ZAYIF |
-| SAHOL | 02 Dip Bulucu (Banker) | 15 Dakika | stop 2.5 ATR + iz stop 3 ATR | 32 | 0.59 | %34 | 1.3 | -5.8% | +3.6% | -4.7% | ZAYIF |
-| ECILC | 26 İlk Mum Kırılımı + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 31 | 0.57 | %39 | 1.22 | -7.8% | +4.0% | -4.8% | ZAYIF |
-| KRDMD | 04 AlphaTrend + 17 Darvas Kutusu | 5 Dakika | stop 2.5 ATR + iz stop 3 ATR | 49 | 0.83 | %37 | 1.07 | -8.6% | +1.1% | -4.8% | ZAYIF |
-| TURSG | 19 CCI Dip + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 52 | 0.96 | %21 | 1.41 | -8.6% | +7.5% | -4.8% | ZAYIF |
-| BERA | 03 Dip Bulucu-2 (VixFix) + 21 MACD Kesişimi | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 45 | 0.83 | %36 | 1.16 | -5.1% | +2.8% | -4.9% | ZAYIF |
-| ISMEN | 06 AlphaTrend+SuperTrend + 23 EMA Kombo | 5 Dakika | stop 2.5 ATR + iz stop 3 ATR | 45 | 0.76 | %27 | 0.86 | -7.3% | -2.0% | -5.0% | ZAYIF |
-| KCHOL | 02 Dip Bulucu (Banker) + 25 VWAP Kesişimi | 5 Dakika | stop 2.5 ATR + hedef 2R | 43 | 0.73 | %33 | 1.12 | -6.4% | +1.4% | -5.1% | ZAYIF |
-| FENER | 06 AlphaTrend+SuperTrend + 10 T3 Tillson | 5 Dakika | stop 2.5 ATR + hedef 2R | 36 | 0.61 | %33 | 0.9 | -5.9% | -1.7% | -5.2% | ZAYIF |
-| AEFES | 06 AlphaTrend+SuperTrend + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 33 | 0.61 | %27 | 0.98 | -6.4% | -0.5% | -5.3% | ZAYIF |
-| TAVHL | 03 Dip Bulucu-2 (VixFix) + 18 Fisher Dip | 15 Dakika | Sinyal çıkışı | 42 | 0.78 | %55 | 1.22 | -6.1% | +4.5% | -5.4% | ZAYIF |
-| EKGYO | 03 Dip Bulucu-2 (VixFix) + 18 Fisher Dip | 15 Dakika | stop 1.5 ATR + hedef 3R | 41 | 0.76 | %42 | 1.22 | -5.6% | +3.3% | -5.6% | ZAYIF |
-| PETKM | 06 AlphaTrend+SuperTrend + 29 EMA 9x21 + VWAP | 5 Dakika | stop 2.5 ATR + hedef 2R | 41 | 0.69 | %44 | 1.27 | -9.0% | +4.1% | -5.8% | ZAYIF |
-| AKFYE | 01 RSI Karpuzlu + 23 EMA Kombo | 15 Dakika | stop 1.5 ATR + hedef 2R | 36 | 0.67 | %33 | 1.2 | -7.6% | +3.3% | -5.9% | ZAYIF |
-| BRYAT | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R | 29 | 0.54 | %45 | 0.96 | -8.1% | -0.7% | -6.0% | ZAYIF |
-| BIMAS | 14 EMA 5x22 + 26 İlk Mum Kırılımı | 15 Dakika | stop 2.5 ATR + hedef 3R | 38 | 0.7 | %37 | 0.71 | -7.4% | -4.6% | -6.2% | ZAYIF |
-| CIMSA | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R | 41 | 0.76 | %39 | 0.93 | -7.4% | -1.3% | -6.3% | ZAYIF |
-| DOHOL | 09 ALMA + 14 EMA 5x22 | 15 Dakika | stop 1.5 ATR + hedef 2R | 49 | 0.91 | %33 | 0.8 | -7.2% | -3.6% | -6.5% | ZAYIF |
-| GARAN | 21 MACD Kesişimi + 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 2R | 41 | 0.76 | %37 | 1.01 | -8.6% | -0.0% | -6.5% | ZAYIF |
-| TKFEN | 28 Stokastik RSI | 5 Dakika | stop 1.5 ATR + hedef 2R | 132 | 2.24 | %46 | 1.08 | -10.1% | +4.3% | -6.9% | ZAYIF |
-| KONYA | 10 T3 Tillson + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R | 38 | 0.69 | %34 | 0.89 | -7.7% | -2.5% | -7.0% | ZAYIF |
-| HALKB | 21 MACD Kesişimi | 15 Dakika | Sinyal çıkışı | 60 | 1.11 | %22 | 0.95 | -11.1% | -2.1% | -7.1% | ZAYIF |
-| PGSUS | 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R | 33 | 0.61 | %36 | 1.09 | -8.9% | +1.2% | -7.3% | ZAYIF |
-| VAKBN | 15 WMA 9x15 + 29 EMA 9x21 + VWAP | 15 Dakika | stop 2.5 ATR + hedef 2R | 36 | 0.67 | %39 | 1.13 | -7.7% | +2.1% | -7.6% | ZAYIF |
-| SASA | 02 Dip Bulucu (Banker) + 27 RSI(2) Dip | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 36 | 0.67 | %28 | 0.6 | -7.9% | -7.4% | -7.9% | ZAYIF |
-| ALARK | 02 Dip Bulucu (Banker) + 14 EMA 5x22 | 5 Dakika | stop 2.5 ATR + hedef 2R | 53 | 0.9 | %38 | 1.06 | -8.3% | +0.8% | -8.0% | ZAYIF |
-| OTKAR | 03 Dip Bulucu-2 (VixFix) + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R | 39 | 0.72 | %38 | 1.01 | -11.6% | -0.2% | -8.2% | ZAYIF |
-| BJKAS | 03 Dip Bulucu-2 (VixFix) + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 62 | 1.15 | %47 | 1.15 | -10.6% | +3.3% | -8.3% | ZAYIF |
-| BTCIM | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | Sinyal çıkışı | 38 | 0.7 | %47 | 1.28 | -10.5% | +6.8% | -8.4% | ZAYIF |
-| ASTOR | 01 RSI Karpuzlu | 15 Dakika | Sinyal çıkışı | 66 | 1.22 | %29 | 1.27 | -17.2% | +10.2% | -8.5% | ZAYIF |
-| ADEL | 01 RSI Karpuzlu + 18 Fisher Dip | 15 Dakika | Sinyal çıkışı | 50 | 0.93 | %40 | 1.34 | -10.2% | +7.5% | -8.8% | ZAYIF |
-| CLEBI | 08 MACD Dip + 15 WMA 9x15 | 15 Dakika | Sinyal çıkışı | 39 | 0.72 | %18 | 0.64 | -10.5% | -5.9% | -9.2% | ZAYIF |
-| SKBNK | 07 Parabolic SAR | 15 Dakika | stop 2.5 ATR + hedef 2R | 61 | 1.13 | %43 | 1.05 | -13.9% | +1.1% | -9.5% | ZAYIF |
-| SELEC | 03 Dip Bulucu-2 (VixFix) + 05 SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 3R | 45 | 0.76 | %40 | 1.59 | -17.3% | +21.8% | -9.6% | ZAYIF |
-| AKSEN | 19 CCI Dip | 15 Dakika | Sinyal çıkışı | 49 | 0.91 | %51 | 1.83 | -12.7% | +22.9% | -9.7% | ORTA |
-| AKBNK | 08 MACD Dip + 11 Bollinger Orta Bant | 15 Dakika | stop 1.5 ATR + hedef 2R | 56 | 1.04 | %29 | 0.86 | -11.1% | -3.0% | -9.9% | ZAYIF |
-| REEDR | 19 CCI Dip + 27 RSI(2) Dip | 15 Dakika | stop 2.5 ATR + iz stop 3 ATR | 58 | 1.07 | %52 | 1.22 | -11.6% | +5.8% | -10.1% | ZAYIF |
-| MIATK | 13 EMA 5x13 + 19 CCI Dip | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 123 | 2.08 | %32 | 1.32 | -14.2% | +16.0% | -11.0% | ZAYIF |
-| BSOKE | 28 Stokastik RSI | 5 Dakika | stop 2.5 ATR + hedef 3R | 96 | 1.63 | %46 | 1.14 | -18.9% | +9.5% | -11.6% | ZAYIF |
-| KTLEV | 03 Dip Bulucu-2 (VixFix) + 26 İlk Mum Kırılımı | 5 Dakika | stop 2.5 ATR + iz stop 3 ATR | 40 | 0.68 | %50 | 1.53 | -17.9% | +20.8% | -11.7% | ORTA |
-| PASEU | 08 MACD Dip + 18 Fisher Dip | 5 Dakika | stop 1.5 ATR + hedef 3R | 63 | 1.07 | %43 | 1.4 | -12.9% | +19.7% | -11.9% | ZAYIF |
-| OBAMS | 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 92 | 1.7 | %24 | 0.72 | -20.0% | -12.7% | -18.9% | ZAYIF |
-| DSTKF | 27 RSI(2) Dip | 5 Dakika | stop 2.5 ATR + hedef 2R | 70 | 1.19 | %49 | 0.87 | -26.0% | -10.5% | -22.6% | ZAYIF |
+| KONTR | 25 VWAP Kesişimi | 1 Saat | stop 1.5 ATR + iz stop 3 ATR | 462 | 0.66 | %30 | 0.92 | -51.7% | -23.3% | +34.8% | ZAYIF |
+| DSTKF | 03 Dip Bulucu-2 (VixFix) | 15 Dakika | stop 2.5 ATR + iz stop 3 ATR | 40 | 0.74 | %20 | 3.17 | -4.5% | +33.1% | +21.5% | ORTA |
+| KCAER | 08 MACD Dip + 18 Fisher Dip | 15 Dakika | Sinyal çıkışı | 34 | 0.63 | %53 | 2.32 | -4.3% | +18.4% | +8.6% | GÜÇLÜ |
+| KTLEV | 03 Dip Bulucu-2 (VixFix) + 26 İlk Mum Kırılımı | 5 Dakika | stop 2.5 ATR + iz stop 3 ATR | 47 | 0.8 | %51 | 2.0 | -17.9% | +47.1% | +7.2% | GÜÇLÜ |
+| PASEU | 03 Dip Bulucu-2 (VixFix) + 19 CCI Dip | 15 Dakika | Sinyal çıkışı | 29 | 0.54 | %45 | 2.31 | -9.9% | +44.0% | +5.3% | ORTA |
+| TOASO | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 3R | 32 | 0.59 | %41 | 1.77 | -6.0% | +11.2% | +5.3% | ORTA |
+| BTCIM | 18 Fisher Dip | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 52 | 0.96 | %48 | 1.68 | -6.5% | +24.2% | +4.9% | ORTA |
+| AGROT | 07 Parabolic SAR + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 32 | 0.59 | %47 | 1.6 | -3.3% | +6.9% | +3.5% | ORTA |
+| CWENE | 13 EMA 5x13 + 14 EMA 5x22 | 15 Dakika | Sinyal çıkışı | 41 | 0.76 | %32 | 1.96 | -5.7% | +23.1% | +3.4% | ORTA |
+| ARCLK | 06 AlphaTrend+SuperTrend + 17 Darvas Kutusu | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 37 | 0.63 | %49 | 1.71 | -3.1% | +7.2% | +3.3% | ORTA |
+| HEKTS | 14 EMA 5x22 + 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 26 | 0.48 | %35 | 1.68 | -5.4% | +9.2% | +3.2% | ORTA |
+| GLRMK | 02 Dip Bulucu (Banker) + 07 Parabolic SAR | 15 Dakika | Sinyal çıkışı | 29 | 0.54 | %45 | 2.34 | -4.7% | +12.8% | +2.9% | ORTA |
+| ECILC | 08 MACD Dip + 28 Stokastik RSI | 15 Dakika | stop 1.5 ATR + hedef 2R | 26 | 0.48 | %42 | 1.86 | -1.7% | +6.3% | +2.8% | ORTA |
+| SELEC | 03 Dip Bulucu-2 (VixFix) + 15 WMA 9x15 | 5 Dakika | stop 2.5 ATR + hedef 3R | 105 | 1.78 | %43 | 1.71 | -9.9% | +45.6% | +2.7% | ORTA |
+| GUBRF | 22 Erik Kombo + 25 VWAP Kesişimi | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 35 | 0.59 | %40 | 1.62 | -3.1% | +6.4% | +2.4% | ORTA |
+| MPARK | 03 Dip Bulucu-2 (VixFix) + 19 CCI Dip | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 34 | 0.63 | %53 | 1.95 | -3.1% | +12.6% | +1.6% | GÜÇLÜ |
+| ASELS | 08 MACD Dip + 10 T3 Tillson | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 35 | 0.65 | %34 | 2.25 | -2.1% | +13.9% | +1.3% | ORTA |
+| ISMEN | 06 AlphaTrend+SuperTrend + 29 EMA 9x21 + VWAP | 5 Dakika | stop 2.5 ATR + iz stop 3 ATR | 39 | 0.66 | %38 | 1.24 | -4.3% | +2.7% | +1.3% | ZAYIF |
+| TAVHL | 03 Dip Bulucu-2 (VixFix) | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 48 | 0.89 | %44 | 1.43 | -3.4% | +7.9% | +1.3% | ORTA |
+| BRSAN | 04 AlphaTrend + 15 WMA 9x15 | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 24 | 0.44 | %42 | 3.06 | -3.8% | +15.1% | +1.2% | ORTA |
+| AKSA | 14 EMA 5x22 + 26 İlk Mum Kırılımı | 15 Dakika | stop 2.5 ATR + hedef 3R | 29 | 0.54 | %48 | 2.05 | -3.6% | +11.3% | +1.0% | ORTA |
+| TURSG | 26 İlk Mum Kırılımı + 30 Hızlı SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 39 | 0.66 | %41 | 2.17 | -3.5% | +18.6% | +0.8% | ORTA |
+| MAVI | 07 Parabolic SAR + 18 Fisher Dip | 15 Dakika | Sinyal çıkışı | 39 | 0.72 | %36 | 1.39 | -5.1% | +4.6% | +0.5% | ORTA |
+| ASTOR | 05 SuperTrend + 30 Hızlı SuperTrend | 5 Dakika | Sinyal çıkışı | 68 | 1.15 | %40 | 1.41 | -13.8% | +16.5% | +0.4% | ORTA |
+| HALKB | 02 Dip Bulucu (Banker) + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R | 29 | 0.54 | %24 | 1.99 | -3.9% | +9.0% | +0.0% | ZAYIF |
+| ULKER | 03 Dip Bulucu-2 (VixFix) + 15 WMA 9x15 | 15 Dakika | stop 1.5 ATR + hedef 3R | 28 | 0.52 | %43 | 1.44 | -2.7% | +2.8% | -0.2% | ZAYIF |
+| TUPRS | 14 EMA 5x22 + 21 MACD Kesişimi | 15 Dakika | stop 2.5 ATR + iz stop 3 ATR | 31 | 0.57 | %42 | 1.58 | -1.9% | +6.0% | -0.3% | ZAYIF |
+| SMRTG | 04 AlphaTrend + 23 EMA Kombo | 5 Dakika | stop 1.5 ATR + hedef 2R | 50 | 0.85 | %44 | 1.64 | -3.8% | +12.8% | -0.4% | ZAYIF |
+| PETKM | 06 AlphaTrend+SuperTrend + 29 EMA 9x21 + VWAP | 5 Dakika | stop 1.5 ATR + hedef 3R | 41 | 0.69 | %42 | 1.39 | -6.7% | +5.0% | -0.6% | ZAYIF |
+| KCHOL | 25 VWAP Kesişimi + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 40 | 0.74 | %42 | 1.25 | -4.4% | +3.4% | -0.8% | ZAYIF |
+| KRDMD | 24 Bollinger Kombo + 26 İlk Mum Kırılımı | 5 Dakika | Sinyal çıkışı | 42 | 0.71 | %29 | 1.22 | -4.2% | +2.5% | -0.8% | ZAYIF |
+| YEOTK | 10 T3 Tillson + 21 MACD Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R | 57 | 1.06 | %47 | 1.89 | -8.0% | +23.3% | -0.9% | ZAYIF |
+| GOLTS | 04 AlphaTrend + 17 Darvas Kutusu | 5 Dakika | Sinyal çıkışı | 45 | 0.76 | %49 | 1.5 | -3.4% | +7.0% | -1.0% | ZAYIF |
+| FENER | 30 Hızlı SuperTrend | 15 Dakika | stop 1.5 ATR + hedef 3R | 27 | 0.5 | %44 | 1.29 | -4.8% | +3.8% | -1.1% | ZAYIF |
+| TTRAK | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R | 45 | 0.83 | %44 | 1.15 | -5.0% | +2.7% | -1.1% | ZAYIF |
+| BRYAT | 06 AlphaTrend+SuperTrend + 09 ALMA | 15 Dakika | stop 1.5 ATR + hedef 3R | 32 | 0.59 | %41 | 1.58 | -3.0% | +5.9% | -1.2% | ZAYIF |
+| AEFES | 06 AlphaTrend+SuperTrend + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R | 30 | 0.56 | %30 | 1.23 | -6.2% | +2.4% | -1.4% | ZAYIF |
+| AKFYE | 10 T3 Tillson + 18 Fisher Dip | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 36 | 0.67 | %36 | 1.26 | -4.4% | +4.7% | -1.4% | ZAYIF |
+| TTKOM | 01 RSI Karpuzlu + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + hedef 2R | 29 | 0.54 | %41 | 1.4 | -4.9% | +3.5% | -1.4% | ZAYIF |
+| DOHOL | 15 WMA 9x15 + 24 Bollinger Kombo | 5 Dakika | stop 1.5 ATR + hedef 2R | 36 | 0.61 | %39 | 1.03 | -2.8% | +0.2% | -1.5% | ZAYIF |
+| AKBNK | 02 Dip Bulucu (Banker) + 05 SuperTrend | 5 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 34 | 0.58 | %44 | 1.23 | -3.9% | +2.2% | -1.6% | ZAYIF |
+| AGHOL | 27 RSI(2) Dip + 28 Stokastik RSI | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 56 | 1.04 | %54 | 1.17 | -3.3% | +2.2% | -1.7% | ZAYIF |
+| SOKM | 03 Dip Bulucu-2 (VixFix) + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 66 | 1.22 | %58 | 0.86 | -6.9% | -2.3% | -1.7% | ZAYIF |
+| CLEBI | 09 ALMA + 17 Darvas Kutusu | 15 Dakika | stop 1.5 ATR + hedef 3R | 29 | 0.54 | %38 | 0.93 | -3.2% | -0.8% | -1.9% | ZAYIF |
+| GRSEL | 19 CCI Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 34 | 0.63 | %62 | 1.77 | -4.4% | +10.8% | -1.9% | ORTA |
+| TSKB | 09 ALMA + 17 Darvas Kutusu | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 28 | 0.52 | %32 | 1.49 | -4.0% | +5.1% | -2.2% | ZAYIF |
+| BIMAS | 27 RSI(2) Dip | 15 Dakika | stop 2.5 ATR + iz stop 3 ATR | 91 | 1.69 | %48 | 0.98 | -5.2% | -0.5% | -2.3% | ZAYIF |
+| ENERY | 07 Parabolic SAR | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 54 | 1.0 | %57 | 1.44 | -3.6% | +7.1% | -2.3% | ORTA |
+| TABGD | 10 T3 Tillson + 26 İlk Mum Kırılımı | 15 Dakika | Sinyal çıkışı | 38 | 0.7 | %42 | 1.66 | -4.5% | +7.2% | -2.3% | ZAYIF |
+| OYAKC | 01 RSI Karpuzlu + 04 AlphaTrend | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 29 | 0.54 | %34 | 1.04 | -4.9% | +0.3% | -2.4% | ZAYIF |
+| KONYA | 17 Darvas Kutusu + 27 RSI(2) Dip | 5 Dakika | stop 2.5 ATR + hedef 2R | 39 | 0.66 | %54 | 0.88 | -3.6% | -0.8% | -2.5% | ZAYIF |
+| ENKAI | 17 Darvas Kutusu + 23 EMA Kombo | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 42 | 0.71 | %29 | 0.92 | -3.8% | -1.2% | -2.7% | ZAYIF |
+| LMKDC | 03 Dip Bulucu-2 (VixFix) + 24 Bollinger Kombo | 5 Dakika | stop 1.5 ATR + iz stop 3 ATR | 48 | 0.81 | %33 | 1.55 | -4.3% | +5.7% | -2.7% | ZAYIF |
+| AKCNS | 17 Darvas Kutusu + 26 İlk Mum Kırılımı | 5 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 42 | 0.71 | %38 | 1.62 | -4.4% | +10.6% | -2.8% | ZAYIF |
+| THYAO | 30 Hızlı SuperTrend | 15 Dakika | Sinyal çıkışı | 35 | 0.65 | %29 | 1.33 | -8.0% | +5.5% | -2.9% | ZAYIF |
+| TUKAS | 18 Fisher Dip + 27 RSI(2) Dip | 5 Dakika | Sinyal çıkışı | 110 | 1.86 | %51 | 1.29 | -7.6% | +7.6% | -2.9% | ZAYIF |
+| SISE | 08 MACD Dip + 22 Erik Kombo | 5 Dakika | stop 2.5 ATR + hedef 3R | 33 | 0.56 | %27 | 0.81 | -3.7% | -1.9% | -3.0% | ZAYIF |
+| AKSEN | 19 CCI Dip | 15 Dakika | Sinyal çıkışı | 47 | 0.87 | %49 | 1.74 | -12.7% | +19.1% | -3.2% | ZAYIF |
+| ISCTR | 21 MACD Kesişimi + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + hedef 3R | 30 | 0.56 | %40 | 1.16 | -6.0% | +1.5% | -3.3% | ZAYIF |
+| ALTNY | 26 İlk Mum Kırılımı + 28 Stokastik RSI | 5 Dakika | Sinyal çıkışı | 44 | 0.75 | %43 | 1.55 | -6.1% | +5.5% | -3.4% | ZAYIF |
+| DOAS | 12 Bollinger20 x EMA50 + 26 İlk Mum Kırılımı | 5 Dakika | stop 2.5 ATR + hedef 3R | 35 | 0.59 | %31 | 0.81 | -5.1% | -1.9% | -3.4% | ZAYIF |
+| ALARK | 13 EMA 5x13 + 26 İlk Mum Kırılımı | 15 Dakika | stop 2.5 ATR + hedef 2R | 47 | 0.87 | %32 | 1.24 | -5.1% | +4.6% | -3.5% | ZAYIF |
+| EUPWR | 10 T3 Tillson + 20 TSI Dip | 5 Dakika | stop 2.5 ATR + hedef 2R | 28 | 0.47 | %50 | 3.32 | -3.8% | +21.2% | -3.5% | ORTA |
+| MGROS | 25 VWAP Kesişimi + 26 İlk Mum Kırılımı | 15 Dakika | stop 1.5 ATR + hedef 3R | 55 | 1.02 | %27 | 0.99 | -6.4% | -0.4% | -3.5% | ZAYIF |
+| EREGL | 03 Dip Bulucu-2 (VixFix) + 24 Bollinger Kombo | 5 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 41 | 0.69 | %29 | 0.85 | -6.1% | -1.5% | -3.8% | ZAYIF |
+| AKFGY | 07 Parabolic SAR + 30 Hızlı SuperTrend | 15 Dakika | Sinyal çıkışı | 25 | 0.46 | %36 | 1.08 | -6.1% | +0.9% | -3.9% | ZAYIF |
+| CIMSA | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R | 44 | 0.81 | %41 | 1.05 | -7.4% | +0.6% | -3.9% | ZAYIF |
+| CCOLA | 15 WMA 9x15 + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 30 | 0.56 | %47 | 1.57 | -5.9% | +5.4% | -4.0% | ZAYIF |
+| YKBNK | 02 Dip Bulucu (Banker) + 05 SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 38 | 0.64 | %45 | 1.25 | -7.3% | +3.1% | -4.1% | ZAYIF |
+| GARAN | 18 Fisher Dip + 19 CCI Dip | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 42 | 0.78 | %48 | 1.08 | -6.3% | +1.1% | -4.2% | ZAYIF |
+| BERA | 03 Dip Bulucu-2 (VixFix) | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 45 | 0.83 | %36 | 1.54 | -8.6% | +10.5% | -4.4% | ZAYIF |
+| SAHOL | 01 RSI Karpuzlu + 03 Dip Bulucu-2 (VixFix) | 15 Dakika | stop 1.5 ATR + hedef 3R | 49 | 0.91 | %31 | 1.1 | -5.7% | +1.3% | -4.4% | ZAYIF |
+| ALFAS | 04 AlphaTrend + 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 3R | 30 | 0.56 | %27 | 1.33 | -4.5% | +3.9% | -4.5% | ZAYIF |
+| SASA | 04 AlphaTrend + 15 WMA 9x15 | 5 Dakika | stop 1.5 ATR + hedef 2R | 27 | 0.46 | %22 | 0.66 | -6.0% | -5.4% | -4.5% | ZAYIF |
+| ZOREN | 10 T3 Tillson + 18 Fisher Dip | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 44 | 0.81 | %30 | 0.84 | -8.8% | -3.8% | -4.5% | ZAYIF |
+| ANSGR | 05 SuperTrend + 12 Bollinger20 x EMA50 | 5 Dakika | Sinyal çıkışı | 39 | 0.66 | %36 | 1.1 | -7.8% | +1.1% | -4.7% | ZAYIF |
+| ENJSA | 11 Bollinger Orta Bant + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 36 | 0.67 | %47 | 1.23 | -5.5% | +2.6% | -5.1% | ZAYIF |
+| TKFEN | 04 AlphaTrend + 26 İlk Mum Kırılımı | 15 Dakika | stop 1.5 ATR + iz stop 3 ATR | 30 | 0.56 | %33 | 1.33 | -11.7% | +5.7% | -5.3% | ZAYIF |
+| VESTL | 01 RSI Karpuzlu + 14 EMA 5x22 | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 37 | 0.69 | %35 | 1.44 | -6.1% | +8.4% | -5.3% | ZAYIF |
+| EKGYO | 03 Dip Bulucu-2 (VixFix) + 18 Fisher Dip | 15 Dakika | stop 1.5 ATR + hedef 3R | 42 | 0.78 | %40 | 1.1 | -8.0% | +1.4% | -5.5% | ZAYIF |
+| ADEL | 01 RSI Karpuzlu + 18 Fisher Dip | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 56 | 1.04 | %32 | 1.22 | -10.4% | +4.6% | -5.6% | ZAYIF |
+| TCELL | 06 AlphaTrend+SuperTrend + 13 EMA 5x13 | 15 Dakika | Sinyal çıkışı | 30 | 0.56 | %40 | 0.83 | -8.1% | -1.9% | -5.8% | ZAYIF |
+| CANTE | 03 Dip Bulucu-2 (VixFix) + 27 RSI(2) Dip | 15 Dakika | Sinyal çıkışı | 49 | 0.91 | %26 | 0.64 | -10.6% | -7.4% | -6.2% | ZAYIF |
+| EGEEN | 14 EMA 5x22 + 19 CCI Dip | 5 Dakika | stop 1.5 ATR + hedef 3R | 85 | 1.44 | %26 | 0.91 | -10.0% | -2.7% | -6.6% | ZAYIF |
+| OTKAR | 07 Parabolic SAR + 29 EMA 9x21 + VWAP | 15 Dakika | stop 1.5 ATR + hedef 2R + iz stop 3 ATR | 30 | 0.56 | %43 | 1.3 | -7.2% | +3.2% | -6.9% | ZAYIF |
+| GESAN | 03 Dip Bulucu-2 (VixFix) + 27 RSI(2) Dip | 15 Dakika | stop 1.5 ATR + hedef 2R | 64 | 1.19 | %58 | 1.2 | -8.2% | +4.3% | -7.2% | ZAYIF |
+| FROTO | 02 Dip Bulucu (Banker) + 07 Parabolic SAR | 15 Dakika | stop 1.5 ATR + hedef 3R + iz stop 3 ATR | 33 | 0.61 | %18 | 0.78 | -7.3% | -3.2% | -7.3% | ZAYIF |
+| ODAS | 03 Dip Bulucu-2 (VixFix) + 18 Fisher Dip | 15 Dakika | stop 2.5 ATR + hedef 3R | 31 | 0.57 | %48 | 1.11 | -9.2% | +1.8% | -7.8% | ZAYIF |
+| PGSUS | 07 Parabolic SAR + 30 Hızlı SuperTrend | 15 Dakika | stop 2.5 ATR + hedef 3R | 36 | 0.67 | %33 | 0.96 | -10.6% | -1.1% | -7.8% | ZAYIF |
+| SKBNK | 05 SuperTrend | 5 Dakika | stop 2.5 ATR + hedef 2R | 51 | 0.86 | %39 | 0.91 | -10.5% | -3.3% | -7.8% | ZAYIF |
+| BINHO | 19 CCI Dip + 25 VWAP Kesişimi | 5 Dakika | stop 1.5 ATR + hedef 2R | 86 | 1.46 | %36 | 1.05 | -9.4% | +1.4% | -8.3% | ZAYIF |
+| VAKBN | 02 Dip Bulucu (Banker) | 15 Dakika | stop 2.5 ATR + hedef 3R + iz stop 3 ATR | 38 | 0.7 | %24 | 1.09 | -8.6% | +1.3% | -8.6% | ZAYIF |
+| MIATK | 13 EMA 5x13 + 19 CCI Dip | 5 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 137 | 2.32 | %31 | 1.26 | -17.7% | +14.6% | -10.0% | ZAYIF |
+| BJKAS | 30 Hızlı SuperTrend | 5 Dakika | Sinyal çıkışı | 42 | 0.71 | %26 | 1.15 | -13.0% | +3.4% | -10.8% | ZAYIF |
+| REEDR | 18 Fisher Dip + 28 Stokastik RSI | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 41 | 0.76 | %44 | 1.16 | -14.3% | +3.9% | -11.7% | ZAYIF |
+| BSOKE | 01 RSI Karpuzlu + 28 Stokastik RSI | 5 Dakika | stop 2.5 ATR + hedef 3R | 113 | 1.92 | %36 | 1.17 | -16.5% | +7.4% | -12.2% | ZAYIF |
+| OBAMS | 25 VWAP Kesişimi | 15 Dakika | stop 2.5 ATR + hedef 2R + iz stop 3 ATR | 91 | 1.69 | %24 | 0.79 | -22.7% | -10.1% | -17.8% | ZAYIF |
