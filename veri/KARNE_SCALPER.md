@@ -5,6 +5,7 @@ Geçmiş testin aksine bu tablo şans eseri iyi görünemez; indikatörün gerç
 
 | Seçim tarihi | Ölçüm tarihi | Hisse | İşlem yapılan | İşlem | Kazanma | Ort. strateji getirisi | Ort. Al-Tut | Stratejinin önde olduğu hisse |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | 2026-12-31 | 97 | 88 | 306 | 40% | -0.01% | +6.97% | 4/97 |
 | 2026-12-19 | 2026-12-25 | 97 | 88 | 376 | 27% | -0.94% | -1.24% | 52/97 |
 | 2026-12-12 | 2026-12-18 | 97 | 96 | 448 | 26% | -1.36% | +0.95% | 27/97 |
 | 2026-12-05 | 2026-12-11 | 97 | 95 | 492 | 29% | -0.84% | -2.28% | 70/97 |
@@ -17,6 +18,6 @@ Geçmiş testin aksine bu tablo şans eseri iyi görünemez; indikatörün gerç
 | 2026-10-17 | 2026-10-23 | 97 | 94 | 372 | 35% | -0.65% | -9.24% | 89/97 |
 | 2026-10-13 | 2026-10-16 | 97 | 90 | 368 | 17% | -3.04% | -6.37% | 70/97 |
 
-**Toplam:** 4409 gerçek işlem, kazanma oranı 28%.
+**Toplam:** 4715 gerçek işlem, kazanma oranı 28%.
 
-_Son güncelleme: 2026-12-26 11:20 UTC_
+_Son güncelleme: 2027-01-02 11:51 UTC_
